@@ -1,1 +1,1 @@
-Welcome to the JonasUniversalCuraSettings wiki!
+Welcome to the UniversalCuraSettings wiki!
