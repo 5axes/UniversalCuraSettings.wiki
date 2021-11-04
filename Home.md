@@ -29,9 +29,9 @@ Figurine (fine details and good cooling)
 
 Prototype (fast and rought result)
 
-Support (Easy support remove)
+Support (Easy support removing)
 
-Vases (spiralize outer contour)
+Vase (spiralize outer contour)
 
 
 ![menuSettings](https://github.com/5axes/UniversalCuraSettings/blob/main/images/settings.jpg)
