@@ -34,7 +34,7 @@ Support (Easy support remove)
 Vases (spiralize outer contour)
 
 
-![menuSettings](./images/settings.jpg)
+![menuSettings](https://github.com/5axes/UniversalCuraSettings/blob/main/images/settings.jpg)
 
 ## How to use It
 
