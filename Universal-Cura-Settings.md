@@ -1,4 +1,3 @@
-# Universal Cura Settings
  
 Universal Cura Settings. 9 types of adjustment to define recommended settings for your current Cura configuration.
  
