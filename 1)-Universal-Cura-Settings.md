@@ -5,6 +5,7 @@ Universal Cura Settings. 9 types of adjustment to define recommended settings fo
 - bed adhesion
 - warping
 - top surface
+- extra quality
 - mechanical
 - small part
 - figurine
@@ -19,6 +20,8 @@ Bed adhesion (first layer settings for a better bed adhesion)
 Warping (increase the first layer adhesoin and avoid nozzle collision with Z hop settings )
 
 Top surface (increase the quality on top surface by using mainly Ironing options)
+
+Extra Quality (increase the quality of the print skin)
 
 Small part (use of a raft adhesion solution to get a better bed adhesion)
 
@@ -51,6 +54,8 @@ Select the type of settings you want to apply to your current Cura configuration
   - [warping](https://github.com/5axes/UniversalCuraSettings/discussions/13)
 
   - [top surface](https://github.com/5axes/UniversalCuraSettings/discussions/17)
+
+  - [extra quality](https://github.com/5axes/UniversalCuraSettings/discussions/31)
         
   - [mechanical](https://github.com/5axes/UniversalCuraSettings/discussions/8)
  
