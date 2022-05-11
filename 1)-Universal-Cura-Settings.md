@@ -1,17 +1,18 @@
  
-Universal Cura Settings. 9 types of adjustment to define recommended settings for your current Cura configuration.
+Universal Cura Settings. 10 types of adjustment to define recommended settings for your current Cura configuration.
  
-- standard
-- bed adhesion
-- warping
-- top surface
-- extra quality
-- mechanical
-- small part
-- figurine
-- prototype
-- support
-- vase
+* standard
+* bed adhesion
+* warping
+* top surface
+* extra quality
+* mechanical
+* small part
+* figurine
+* prototype
+* support
+* vase
+* save material
 
 Standard (general recommended settings)
 
@@ -35,6 +36,7 @@ Support (Easy support removing)
 
 Vase (spiralize outer contour)
 
+Save material (Minimize the material used to print the part)
 
 ![menuSettings](https://github.com/5axes/UniversalCuraSettings/blob/main/images/settings.jpg)
 
