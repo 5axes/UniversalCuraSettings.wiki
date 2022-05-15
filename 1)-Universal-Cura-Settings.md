@@ -1,5 +1,5 @@
  
-Universal Cura Settings. 10 types of adjustment to define recommended settings for your current Cura configuration.
+Universal Cura Settings. 12 types of adjustment to define recommended settings for your current Cura configuration.
  
 * standard
 * bed adhesion
