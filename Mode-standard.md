@@ -1,6 +1,7 @@
 Standard settings
 
-General settings
+## General settings
+
 magic_spiralize => False
 
 adaptive_layer_height_threshold => 250
@@ -301,3 +302,50 @@ layer_height => 0.5 * machine_nozzle_size
 layer_height_0 => 0.2
 Profile Mode settings
 brim_line_count => 10
+
+
+## Standard settings
+
+- meshfix_union_all_remove_holes=False
+            
+- retraction_enable=True
+- roofing_layer_count=1
+- skin_outline_count=0
+            
+- support_roof_pattern=support_interface_pattern
+- support_xy_distance_overhang=(machine_nozzle_size / 2)
+        
+- support_roof_density=97%
+            
+- retraction_hop_enabled=False
+            
+- support_use_towers",False
+- support_tower_diameter",6
+- support_tower_roof_angle",60
+
+- meshfix_maximum_deviation",0.02
+- meshfix_maximum_resolution",0.2            
+
+- support_tree_angle=45°
+- support_tree_branch_diameter_angle=2.5°
+- support_tree_branch_distance=0.5
+- support_tree_collision_resolution=0.15
+
+- roofing_line_width= 0.9 * _line_width)
+            
+- infill_sparse_density",10
+
+- max_skin_angle_for_expansion=90
+- min_infill_area=10
+- min_skin_width_for_expansion=0.1
+
+- coasting_enable=False
+- coasting_speed=100
+- coasting_volume=0.02
+ 
+### Cura 4.X 
+- fill_perimeter_gaps",'nowhere' 
+
+
+
+        
