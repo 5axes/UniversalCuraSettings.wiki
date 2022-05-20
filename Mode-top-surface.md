@@ -13,6 +13,8 @@ Increase the top surfaces quality mainly by using ironing options
 ## 130% Speed_print
 * speed_ironing=(_speed_print*1.3)
 
-* skin_monotonic=True
-* roofing_monotonic=True
-* ironing_monotonic=True
+## Activate monotonic option
+
+* [skin_monotonic](https://github.com/5axes/SettingsGuide/tree/master/resources/articles/top_bottom/skin_monotonic.md)=True
+* [roofing_monotonic](https://github.com/5axes/SettingsGuide/tree/master/resources/articles/top_bottom/roofing_monotonic.md)=True
+* [ironing_monotonic](https://github.com/5axes/SettingsGuide/tree/master/resources/articles/top_bottom/ironing_monotonic.md)=True
