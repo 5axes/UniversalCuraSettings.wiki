@@ -1,4 +1,4 @@
-List of parameters specific to this type of setting.
+List of parameters specific to this type of setting. First layer settings for a better bed adhesion.
 
         - speed_layer_0
         - speed_print_layer_0
