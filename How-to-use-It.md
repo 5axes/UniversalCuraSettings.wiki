@@ -25,4 +25,9 @@ The type of Intent :
 1. [vase](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-vase)
 1. [save material](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-save-material)
 
-Press the Button APPLY to modify your current configuration according to your choice. A message wil be display at the end of the modification with the number of modified parameters.
+Press the Button **APPLY** to modify your current configuration according to your choice. A message will be display at the end of the modification with the number of modified parameters.
+
+![Number of modified parameters](https://github.com/5axes/UniversalCuraSettings/blob/main/images/number-of-modification.jpg)
+
+A List of modified parameters are describe in the Log File of Cura.
+
