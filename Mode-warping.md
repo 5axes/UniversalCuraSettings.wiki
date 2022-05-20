@@ -10,5 +10,5 @@ Warping settings, change the parameters to get a better bed adhesion and avoid n
 ## Z hop
 * retraction_hop_enabled => True
 * retraction_hop => layer_height
-* retraction_retract_speed => 50
-* speed_travel => 100
+* retraction_retract_speed => 50 mm/s
+* speed_travel => 100 mm/s
