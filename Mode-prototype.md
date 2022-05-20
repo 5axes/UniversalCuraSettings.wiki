@@ -5,7 +5,7 @@ Proptotype settings. List of parameters specific to this type of setting. Intent
 * infill_sparse_density=10%           
 * wall_line_count=2
             
-Si Version de Cura is equal to 4.X  fill_perimeter_gaps='nowhere'
+if the version de Cura is equal to 4.X  fill_perimeter_gaps='nowhere'
             
             * max_skin_angle_for_expansion=64
             
@@ -26,19 +26,19 @@ Si Version de Cura is equal to 4.X  fill_perimeter_gaps='nowhere'
 * acceleration_wall_0=500
 * acceleration_wall_x=750
         
-            jerk_enabled=True
-            jerk_infill=15
-            jerk_ironing=17.5
-            jerk_layer_0=7.5
-            jerk_print_layer_0=10
-            jerk_support=15
-            jerk_roofing=15
-            jerk_skirt_brim=10
-            jerk_support_infill=15
-            jerk_topbottom=15
-            jerk_travel=20
-            jerk_wall_0=7.5
-            jerk_wall_x=15           
+* jerk_enabled=True
+* jerk_infill=15
+* jerk_ironing=17.5
+* jerk_layer_0=7.5
+* jerk_print_layer_0=10
+* jerk_support=15
+* jerk_roofing=15
+* jerk_skirt_brim=10
+* jerk_support_infill=15
+* jerk_topbottom=15
+* jerk_travel=20
+* jerk_wall_0=7.5
+* jerk_wall_x=15           
  
             meshfix_maximum_deviation=0.04
             meshfix_maximum_resolution=0.4
