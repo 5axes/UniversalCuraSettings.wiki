@@ -40,11 +40,13 @@ if the version de Cura is equal to 4.X  fill_perimeter_gaps='nowhere'
 * jerk_wall_0=7.5
 * jerk_wall_x=15           
  
-            meshfix_maximum_deviation=0.04
-            meshfix_maximum_resolution=0.4
 
-            min_infill_area=0
-            min_skin_width_for_expansion=0
+## rought
+*  meshfix_maximum_deviation=0.04
+* meshfix_maximum_resolution=0.4
+
+* min_infill_area=0
+* min_skin_width_for_expansion=0
  
             skirt_gap=2
             skirt_line_count=1
