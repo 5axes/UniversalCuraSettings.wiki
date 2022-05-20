@@ -9,11 +9,9 @@ Si Version de Cura is equel to 4.X  fill_perimeter_gaps='nowhere'
             
             * max_skin_angle_for_expansion=64
             
-            # "Top Surface Skin Layers"
-            roofing_layer_count",0)
-            
-
-            skin_preshrink",_skin_preshrink)
+## Top Surface Skin Layers
+*             roofing_layer_count=0
+*             skin_preshrink=
 
 ## Speed                        
 * acceleration_enabled=True
