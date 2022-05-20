@@ -6,7 +6,7 @@ Select the type of settings you want to apply to your current Cura configuration
 
 Extruder type : Bowden or direct drive
 
-The Nozzle Size : 0.2 0.4 0.6 0.8 1.0
+The Nozzle Size : 0.2 / 0.4 / 0.6 / 0.8  / 1.0
 
 The Material : PLA, ABS, PETG, TPU
 
