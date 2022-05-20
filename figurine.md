@@ -10,7 +10,8 @@ Figurine settings for fine details and good cooling
         - brim_line_count => 2
         - wall_line_count => 3
         - support_tree_enable => True
-        # Print Thin Walls
+        
+# Print Thin Walls
         - fill_outline_gaps => True
         
         - speed_travel => 100
