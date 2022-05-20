@@ -5,7 +5,7 @@ Proptotype settings. List of parameters specific to this type of setting. Intent
 * infill_sparse_density=10%           
 * wall_line_count=2
             
-Si Version de Cura is equel to 4.X  fill_perimeter_gaps='nowhere'
+Si Version de Cura is equal to 4.X  fill_perimeter_gaps='nowhere'
             
             * max_skin_angle_for_expansion=64
             
