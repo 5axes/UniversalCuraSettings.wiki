@@ -1,6 +1,6 @@
 Settings modified by the **Save material** option
 
-Use the minimum material
+Use the minimum material for your print
 
 gradual_support_infill_steps=1
 gradual_support_infill_step_height=1.5
@@ -16,5 +16,5 @@ infill_sparse_density=5
 
 infill_pattern='lines'
 
-If Version of cura equal 4.X
+**If Version of cura equal 4.X**
 fill_perimeter_gaps='nowhere'
