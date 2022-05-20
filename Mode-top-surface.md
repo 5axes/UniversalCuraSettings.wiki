@@ -1,7 +1,7 @@
 Increase the top surfaces quality mainly by using ironing options
 
-* ironing_enabled=True
-* ironing_only_highest_layer=True
+* [ironing_enabled](https://github.com/5axes/SettingsGuide/tree/master/resources/articles/top_bottom/ironing_enabled.md)=True
+* [ironing_only_highest_layer](https://github.com/5axes/SettingsGuide/tree/master/resources/articles/top_bottom/ironing_only_highest_layer.md)=True
 
 
 * jerk_ironing=17
