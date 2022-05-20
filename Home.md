@@ -2,44 +2,31 @@
  
 Universal Cura Settings. 12 types of adjustment to define recommended settings for your current Cura configuration.
  
-* standard
-* bed adhesion
-* warping
-* top surface
-* extra quality
-* mechanical
-* small part
-* figurine
-* prototype
-* support
-* vase
-* save material
+* Standard		(general recommended settings)
 
-Standard		(general recommended settings)
+* Bed adhesion	(first layer settings for a better bed adhesion)
 
-Bed adhesion	(first layer settings for a better bed adhesion)
+* Warping			(increase the first layer adhesoin and avoid nozzle collision with Z hop settings )
 
-Warping			(increase the first layer adhesoin and avoid nozzle collision with Z hop settings )
+* Top surface		(increase the quality on top surface by using mainly Ironing options)
 
-Top surface		(increase the quality on top surface by using mainly Ironing options)
+* Extra Quality	(increase the quality of the print skin)
 
-Extra Quality	(increase the quality of the print skin)
+* Small part		(use of a raft adhesion solution to get a better bed adhesion)
 
-Small part		(use of a raft adhesion solution to get a better bed adhesion)
+* Mechanical		(dimensionally accurate, stiff and durable)
 
-Mechanical		(dimensionally accurate, stiff and durable)
+* Figurine		(fine details and good cooling)
 
-Figurine		(fine details and good cooling)
+* Prototype		(fast and rought result)
 
-Prototype		(fast and rought result)
+* Support			(easy support remove)
 
-Support			(easy support remove)
+* Vase			(spiralize outer contour)
 
-Vase			(spiralize outer contour)
+* Save material	(use the minimum material)
 
-Save material	(use the minimum material)
-
-![menuSettings](./images/settings.jpg)
+![menuSettings](https://github.com/5axes/UniversalCuraSettings/blob/main/images/settings.jpg)
 
 ## How to use It
 
@@ -50,27 +37,18 @@ Select the type of settings you want to apply to your current Cura configuration
 - The Material    : PLA, ABS, PETG, TPU
 - The type of Intent  :
 
-  - [standard](https://github.com/5axes/UniversalCuraSettings/discussions/12)
-       
-  - [bed adhesion](https://github.com/5axes/UniversalCuraSettings/discussions/9) 
-        
-  - [warping](https://github.com/5axes/UniversalCuraSettings/discussions/13)
-
-  - [top surface](https://github.com/5axes/UniversalCuraSettings/discussions/17)
-  
-  - [extra quality](https://github.com/5axes/UniversalCuraSettings/discussions/31)
-        
-  - [mechanical](https://github.com/5axes/UniversalCuraSettings/discussions/8)
- 
-  - [small part](https://github.com/5axes/UniversalCuraSettings/discussions/18)
-  
-  - [figurine](https://github.com/5axes/UniversalCuraSettings/discussions/14)
-        
-  - [prototype](https://github.com/5axes/UniversalCuraSettings/discussions/10)
-
-  - [support](https://github.com/5axes/UniversalCuraSettings/discussions/22) 
-  - [vase](https://github.com/5axes/UniversalCuraSettings/discussions/15)
-  - [save material](https://github.com/5axes/UniversalCuraSettings/discussions/27) 
+  - [standard](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-standard)
+  - [bed adhesion](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-bed-adhesion) 
+  - [warping](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-warping)
+  - [top surface](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-top-surface)  
+  - [extra quality](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-extra-quality)       
+  - [mechanical](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-mechanical)
+  - [small part](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-small-part)
+  - [figurine](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-figurine)     
+  - [prototype](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-prototype)
+  - [support](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-support) 
+  - [vase](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-vase)
+  - [save material](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-save-material) 
   
   
 Press the Button **APPLY** to modify your current configuration according to your choice. A message wil be display at the end of the modification with the number of modified parameters.
