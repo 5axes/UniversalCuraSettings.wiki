@@ -2,6 +2,10 @@ Warping settings, change the parameters to get a better bed adhesion and avoid n
 
 * adhesion_type => brim
 
+From Cura 5.0 :
+* material_alternate_walls => True
+
+
 ## Avoid combing
 * retraction_combing => off
 * retraction_combing_max_distance => 33
