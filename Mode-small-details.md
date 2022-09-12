@@ -1,5 +1,6 @@
-Print Part with Small Details
+Settings modified by the **Small Details** option
 
+Print Part with Small Details
 
 small_feature_speed_factor_0=20
 small_hole_max_size=4.0
