@@ -26,6 +26,8 @@ Universal Cura Settings. 12 types of adjustment to define recommended settings f
 
 * Save material	(use the minimum material)
 
+* Small Details	(Print part with small Details)
+
 ![menuSettings](https://github.com/5axes/UniversalCuraSettings/blob/main/images/settings.jpg)
 
 ## How to use It
@@ -49,6 +51,7 @@ Select the type of settings you want to apply to your current Cura configuration
   - [support](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-support) 
   - [vase](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-vase)
   - [save material](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-save-material) 
+  - [small details](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-small-details)
   
   
 Press the Button **APPLY** to modify your current configuration according to your choice. A message wil be display at the end of the modification with the number of modified parameters.
