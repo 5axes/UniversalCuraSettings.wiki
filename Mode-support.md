@@ -2,8 +2,8 @@ Settings in the support mode
 
 ### Easy support remove
 
-* [minimum_support_area](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/minimum_support_area.md) = 8
-* [support_bottom_density](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_bottom_density.md) = 8
+* [minimum_support_area](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/minimum_support_area.md) = 8 mm²
+* [support_bottom_density](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_bottom_density.md) = 8 %
 * [support_bottom_distance](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_bottom_distance.md) = [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height.md)
 * [support_bottom_enable](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_bottom_enable.md) = False
 * [support_bottom_enable](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_bottom_enable.md) = True
