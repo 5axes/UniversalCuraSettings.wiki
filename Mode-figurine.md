@@ -38,7 +38,7 @@ Figurine settings for fine details and good cooling
 if Cura release < 5 :
  - [fill_perimeter_gaps](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/fill_perimeter_gaps.md) => 'nowhere'  
             
- - [z_seam_corner](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/z_seam_corner.md) => [z_seam_corner_weighted](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/z_seam_corner_weighted.md)
+ - [z_seam_corner](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/z_seam_corner.md) => 'z_seam_corner_weighted'
  
 ## Z Hop When Retracted
 
