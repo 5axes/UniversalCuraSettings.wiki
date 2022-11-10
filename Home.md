@@ -71,6 +71,14 @@ The question is often asked : "which settings are changed by the plugin". For mo
 
 ![Help](https://github.com/5axes/UniversalCuraSettings/blob/main/images/help.png)
 
+In the Cura log file you will also find for each action, the list of variables and values modified by the plugin : 
+
+![log info](https://github.com/5axes/UniversalCuraSettings/blob/main/images/log_info.png)
+
+As well as a message showed by the plugin concerning the number of parameters modified
+
+![Message](https://github.com/5axes/UniversalCuraSettings/blob/main/images/info_modif.png)
+
 
 ## Why is it call Universal Cura Settings
 
