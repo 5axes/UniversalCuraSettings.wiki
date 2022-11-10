@@ -26,7 +26,7 @@ Settings in the support mode
 * [support_roof_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_roof_height.md) = [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/infill_sparse_density.md) * 6
 * [support_roof_offset](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_roof_offset.md) = [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/infill_sparse_density.md) * 3
 * [support_structure](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_structure.md) = 'normal'
-* [support_top_distance](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_top_distance.md) = _layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/infill_sparse_density.md)
+* [support_top_distance](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_top_distance.md) = [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height.md)
 * [support_type](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_type.md) = 'buildplate'
 * [support_wall_count](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_wall_count.md) = 0
 * [support_xy_distance](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_xy_distance.md) = [line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md) *2
