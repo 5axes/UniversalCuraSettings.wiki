@@ -7,11 +7,11 @@ The option  "General settings" are used to modify this large number of settings.
 ## General Settings
 
 
-- [Line_Width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/Line_Width.md) = [machine_nozzle_size](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/machine_nozzle_size.md)
+1. [Line_Width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/Line_Width.md) = [machine_nozzle_size](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/machine_nozzle_size.md)
 
-- [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height.md) = 0.5 * [machine_nozzle_size](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/machine_nozzle_size.md)
+1. [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height.md) = 0.5 * [machine_nozzle_size](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/machine_nozzle_size.md)
 
-- [layer_height_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height_0.md) = [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height.md) + 0.04
+1. [layer_height_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height_0.md) = [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height.md) + 0.04
 
 - [material_print_temperature](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/material_print_temperature.md) = 200°C
 
