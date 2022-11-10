@@ -71,3 +71,5 @@ If you want to use two different types of settings (e.g. one setting for a mecha
 +
 ![Warping](https://github.com/5axes/UniversalCuraSettings/blob/main/images/warping.png)
 
+
+![Messages modifications](https://github.com/5axes/UniversalCuraSettings/blob/main/images/messages.png)
