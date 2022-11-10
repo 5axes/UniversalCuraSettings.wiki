@@ -1,5 +1,8 @@
 Figurine settings for fine details and good cooling
 
+- [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height.md) = 0.3 * [machine_nozzle_size](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/machine_nozzle_size.md)
+
+
 - [infill_sparse_density](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/infill_sparse_density.md) => 8 %
         
 - [fill_perimeter_gaps](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/fill_perimeter_gaps.md) => 'nowhere'
