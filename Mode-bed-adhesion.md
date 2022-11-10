@@ -1,11 +1,11 @@
 List of parameters specific to this type of setting. First layer settings for a better bed adhesion.
 
-        - [speed_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_layer_0.md)
-        - [speed_print_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_print_layer_0.md)
-        - [speed_travel_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_travel_layer_0.md)
-        - [skirt_brim_speed](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/skirt_brim_speed.md)
-        - [acceleration_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/acceleration_layer_0.md)
-        - [acceleration_print_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/acceleration_print_layer_0.md)
+- [speed_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_layer_0.md)
+- [speed_print_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_print_layer_0.md)
+- [speed_travel_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_travel_layer_0.md)
+- [skirt_brim_speed](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/skirt_brim_speed.md)
+- [acceleration_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/acceleration_layer_0.md)
+- [acceleration_print_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/acceleration_print_layer_0.md)
 - [acceleration_travel_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/acceleration_travel_layer_0.md)
 - [acceleration_skirt_brim](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/acceleration_skirt_brim.md)
 - [jerk_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/jerk_layer_0.md)
