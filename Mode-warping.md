@@ -19,3 +19,8 @@ From Cura 5.0 :
 - [retraction_hop](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/retraction_hop.md) => [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height.md)
 
 - [speed_travel](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_travel.md) => 100 mm/s
+
+## Reduce the Build plate temperature by 20%
+
+- [material_bed_temperature](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/material_bed_temperature.md) => actual material_bed_temperature*0.8
+- [material_bed_temperature_layer_0](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/material_bed_temperature_layer_0.md) => actual material_bed_temperature*0.8  
