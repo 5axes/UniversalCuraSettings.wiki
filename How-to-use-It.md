@@ -51,3 +51,17 @@ In the Cura log file you will also find for each action, the list of variables a
 As well as a message showed by the plugin concerning the number of parameters modified :
  
 ![Message](https://github.com/5axes/UniversalCuraSettings/blob/main/images/info_modi.png)
+
+
+## Limit the number of modified parameter
+
+If you don't want the Plugin to modify some parameters related to the material or the diameter of the nozzle, you can leave these parameters unspecified.
+
+- Extruder Type : unknow
+- Nozzle size  : not specified
+- Material : unknow
+
+
+![Limited modification](https://github.com/5axes/UniversalCuraSettings/blob/main/images/limited_modification.png)
+
+
