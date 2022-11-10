@@ -10,7 +10,11 @@ Increase the top surfaces quality mainly by using ironing options
 
 * [acceleration_ironing](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/acceleration_ironing.md)=1000 mm/s²
 
-## 130% Speed_print
+###  Experimental Option
+
+* [ironing_monotonic](https://github.com/5axes/SettingsGuide/tree/master/resources/articles/top_bottom/ironing_monotonic.md)=True
+
+### Ironing speed set to 130% print speed
 
 * [speed_ironing](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_ironing.md)=[speed_print](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_print.md)*1.3
 
@@ -19,6 +23,3 @@ Increase the top surfaces quality mainly by using ironing options
 * [skin_monotonic](https://github.com/5axes/SettingsGuide/tree/master/resources/articles/top_bottom/skin_monotonic.md)=True
 * [roofing_monotonic](https://github.com/5axes/SettingsGuide/tree/master/resources/articles/experimental/roofing_monotonic.md)=True   
 
-###  Experimental Option
-
-* [ironing_monotonic](https://github.com/5axes/SettingsGuide/tree/master/resources/articles/top_bottom/ironing_monotonic.md)=True
