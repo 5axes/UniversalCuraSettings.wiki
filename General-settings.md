@@ -293,10 +293,6 @@ The option  "General settings" are used to modify this large number of settings.
 
 1. [z_seam_type](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/z_seam_type.md) = 'back'
 
-if [top_bottom_pattern](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/top_bottom_pattern.md) != 'concentric':
-1. [skin_overlap](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/skin_overlap.md) = 10
-else:
-1. [skin_overlap](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/skin_overlap.md) = 15
 
 1. [skin_line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/skin_line_width.md) = [line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)
 
@@ -310,5 +306,12 @@ else:
 
 1. [support_xy_distance_overhang](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_xy_distance_overhang.md) = ([machine_nozzle_size](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/machine_nozzle_size.md) / 2)
 
-
 1. [brim_line_count](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/brim_line_count.md) = 10
+
+
+if [top_bottom_pattern](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/top_bottom_pattern.md) != 'concentric':
+- [skin_overlap](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/skin_overlap.md) = 10
+
+else:
+
+- [skin_overlap](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/skin_overlap.md) = 15
