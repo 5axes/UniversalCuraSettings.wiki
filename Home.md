@@ -1,5 +1,6 @@
 # Universal Cura Settings
- 
+
+
 Universal Cura Settings. 12 types of adjustment to define recommended settings for your current Cura configuration.
  
 * Standard		(general recommended settings)
@@ -55,6 +56,14 @@ Select the type of settings you want to apply to your current Cura configuration
   
   
 Press the Button **APPLY** to modify your current configuration according to your choice. A message wil be display at the end of the modification with the number of modified parameters.
+
+### Standard Settings Option
+
+![Standard Settings](https://github.com/5axes/UniversalCuraSettings/blob/main/images/standard_settings.png)
+
+This option are used to modify a large number of settings which are call ["Standard settings"](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-standard#general-settings).
+
+The first time you used the plugin up to 70 parameters are modified this is mainly this standard settings. Then depending of the intent you decide to use less than 20 parameters are generaly modified. By uncheking this option the initial bunch of parameters are not modified.
 
 
 ## Why is it call Universal Cura Settings
