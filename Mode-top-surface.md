@@ -12,7 +12,7 @@ Increase the top surfaces quality mainly by using ironing options
 
 ## 130% Speed_print
 
-* [speed_ironing](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_ironing.md)=([speed_print](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_print.md)*1.3)
+* [speed_ironing](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_ironing.md)=[speed_print](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/speed_print.md)*1.3
 
 ## Activate monotonic option
 
