@@ -4,12 +4,11 @@ Select the type of settings you want to apply to your current Cura configuration
 ![Selection](https://github.com/5axes/UniversalCuraSettings/blob/main/images/settings.jpg)
 
 
-- Extruder type   : Bowden or direct drive
+- Extruder type   : Bowden or Direct drive
 - The Nozzle Size : 0.2 0.4 0.6 0.8 1.0
 - The Material    : PLA, ABS, PETG, TPU
-- The type of Intent  :
 
-The type of Intent :
+- The type of Intent  :
 
 1. [standard](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-standard)
 1. [bed adhesion](https://github.com/5axes/UniversalCuraSettings/wiki/Mode-bed-adhesion)
