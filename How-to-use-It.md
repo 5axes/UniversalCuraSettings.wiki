@@ -61,7 +61,14 @@ If you don't want the Plugin to modify some parameters related to the material o
 - Nozzle size  : not specified
 - Material : unknow
 
-## Limit the number of modified parameter
 ![Limited modification](https://github.com/5axes/UniversalCuraSettings/blob/main/images/limited_modification.png)
 
+## Limit the number of modified parameter
+
+If you want to use two different types of settings (e.g. one setting for a mechanical part and then set the parameters to limit warping problems); you can first apply the mode: **mechanical** Press Apply , then change to **warping** mode and press Apply again.
+
+
+![Mechanical](https://github.com/5axes/UniversalCuraSettings/blob/main/images/mechanical.png)
++
+![Warping](https://github.com/5axes/UniversalCuraSettings/blob/main/images/warping.png)
 
