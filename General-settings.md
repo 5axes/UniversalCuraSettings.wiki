@@ -4,7 +4,7 @@ Some paramaters are defined to initialize different common settings.
 
 The option  "General settings" are used to modify this large number of settings. 
 
-**Note : ** If the current parameter in the current profile is already equal to the Plugin Value, the parameter is not modified . That"s why the number of modified parameters can change according to the initial Cura Settings.
+**Note :** If the current parameter in the current profile is already equal to the Plugin Value, the parameter is not modified . That"s why the number of modified parameters can change according to the initial Cura Settings.
 
 ## General Settings
 
