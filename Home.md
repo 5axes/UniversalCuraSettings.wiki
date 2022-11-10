@@ -75,9 +75,9 @@ In the Cura log file you will also find for each action, the list of variables a
 
 ![log info](https://github.com/5axes/UniversalCuraSettings/blob/main/images/log_info.png)
 
-As well as a message showed by the plugin concerning the number of parameters modified
-
-![Message](https://github.com/5axes/UniversalCuraSettings/blob/main/images/info_modif.png)
+As well as a message showed by the plugin concerning the number of parameters modified :
+ 
+![Message](https://github.com/5axes/UniversalCuraSettings/blob/main/images/info_modi.png)
 
 
 ## Why is it call Universal Cura Settings
