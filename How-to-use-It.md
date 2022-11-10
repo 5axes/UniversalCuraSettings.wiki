@@ -61,7 +61,7 @@ If you don't want the Plugin to modify some parameters related to the material o
 - Nozzle size  : not specified
 - Material : unknow
 
-
+## Limit the number of modified parameter
 ![Limited modification](https://github.com/5axes/UniversalCuraSettings/blob/main/images/limited_modification.png)
 
 
