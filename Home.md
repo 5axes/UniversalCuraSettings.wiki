@@ -65,6 +65,12 @@ This option are used to modify a large number of settings which are call ["Stand
 
 The first time you used the plugin up to 70 parameters are modified this is mainly this standard settings. Then depending of the intent you decide to use less than 20 parameters are generaly modified. By uncheking this option the initial bunch of parameters are not modified.
 
+### Help informations
+
+The question is often asked : "which settings are changed by the plugin". For more info, you can click on the help icons, located next to the settings to access the Wiki pages of the different settings.
+
+![Help](https://github.com/5axes/UniversalCuraSettings/blob/main/images/help.png)
+
 
 ## Why is it call Universal Cura Settings
 
