@@ -22,5 +22,7 @@ Use the minimum material for your print
 
 - [infill_pattern](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/infill_pattern.md)='lines'
 
-**If Version of cura equal 4.X**
-fill_perimeter_gaps='nowhere'
+
+**If Version of Cura equal 4.X**
+
+- [fill_perimeter_gaps](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/fill_perimeter_gaps.md)='nowhere'
