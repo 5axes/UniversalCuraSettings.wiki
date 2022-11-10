@@ -1,4 +1,4 @@
-Warping settings, change the parameters to get a better bed adhesion and avoid nozzle collision due to part warping ( like Z hop )
+[Warping](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/warping.md) settings, change the parameters to get a better bed adhesion and avoid nozzle collision due to part warping ( like Z hop )
 
 - [adhesion_type](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/adhesion_type.md) => brim
 
