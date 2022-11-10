@@ -2,6 +2,8 @@ Proptotype settings. List of parameters specific to this type of setting. Intent
 
 # Fast and rought
 
+- [layer_height](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/layer_height.md) = 0.6 * [machine_nozzle_size](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/machine_nozzle_size.md)
+
 - [infill_sparse_density](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/infill_sparse_density.md) = 10%           
 - [wall_line_count](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/wall_line_count.md)=2
             
