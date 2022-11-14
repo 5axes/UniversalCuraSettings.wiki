@@ -9,5 +9,6 @@ List of parameters specific to this type of setting. the aim of these settings i
 - [fill_outline_gaps](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/fill_outline_gaps.md) = True
 - [wall_0_inset](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/wall_0_inset.md) = 0.02 mm
 - [infill_sparse_density](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/infill_sparse_density.md) = 15 %
+- [infill_pattern](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/infill_pattern.md) = 'grid'
 
 - [z_seam_corner](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/z_seam_corner.md) = 'z_seam_corner_weighted'
