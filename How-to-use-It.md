@@ -56,9 +56,9 @@ As well as a message showed by the plugin concerning the number of parameters mo
 
 If you don't want the Plugin to modify some parameters related to the material or the diameter of the nozzle, you can leave these parameters unspecified.
 
-- Extruder Type : unknow
+- Extruder Type : unknown
 - Nozzle size  : not specified
-- Material : unknow
+- Material : unknown
 
 ![Limited modification](https://github.com/5axes/UniversalCuraSettings/blob/main/images/limited_modification.png)
 
