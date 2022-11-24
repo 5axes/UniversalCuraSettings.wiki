@@ -1,1 +1,0 @@
-If this option is set to 'unknow' then no modification will be made by the plugin concerning settings related to the material.
