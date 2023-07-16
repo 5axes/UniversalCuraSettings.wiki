@@ -30,17 +30,15 @@ Figurine settings for fine details and good cooling
 
 if self.Major >= 5 and self.Minor >= 4 :
 
-- [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_max_diameter) => ([line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)*16) 
-- [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_bp_diameter) => ([line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)*16)
-- [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_tip_diameter) => ([line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)*6)
-- [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_rest_preference) => 'buildplate'
+- [support_tree_max_diameter](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_max_diameter) => ([line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)*16) 
+- [support_tree_bp_diameter](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_bp_diameter) => ([line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)*16)
+- [support_tree_tip_diameter](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_tip_diameter) => ([line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)*6)
+- [support_tree_rest_preference](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_rest_preference) => 'buildplate'
          
 else:
 
-- [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_collision_resolution") => 0.15
-- [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_branch_distance") => 0.5
-
-            
+- [support_tree_collision_resolution](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_collision_resolution") => 0.15
+- [support_tree_branch_distance](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_branch_distance") => 0.5
 
 
 - [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_branch_diameter_angle.md) => 5°
