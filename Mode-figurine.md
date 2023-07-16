@@ -25,8 +25,20 @@ Figurine settings for fine details and good cooling
 - [support_structure](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_structure.md) => 'tree'  
 
 - [support_tree_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_angle.md) => 45°
-            
+
 - [support_tree_branch_diameter](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_branch_diameter.md) => ([line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)*8)
+
+            if self.Major >= 5 and self.Minor >= 4 :
+                - [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_max_diameter) => ([line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)*16) 
+                - [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_bp_diameter) => ([line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)*16)
+                - [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_tip_diameter) => ([line_width](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/line_width.md)*6)
+                - [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_rest_preference) => 'buildplate'         
+            else:
+                - [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_collision_resolution") => 0.15
+                - [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_branch_distance") => 0.5
+
+            
+
 
 - [support_tree_branch_diameter_angle](https://github.com/5axes/UniversalCuraSettings/tree/main/doc/articles/support_tree_branch_diameter_angle.md) => 5°
 
